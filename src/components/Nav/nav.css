@@ -1,0 +1,62 @@
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1.25rem 3rem;
+    background: transparent;
+    border-bottom: 1px solid transparent;
+    transition: all 0.4s ease;
+}
+
+.nav.scrolled {
+    background: rgba(248, 246, 242, 0.95);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(184, 150, 90, 0.2);
+}
+
+.nav-logo {
+    font-family: "'Cormorant Garamond', Georgia, serif";
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1C1C1E;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    width: 20%;
+}
+
+.nav-logo span {
+    color: #B8965A;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    font-family: "'DM Sans', sans-serif";
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6E6E73;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #B8965A;
+}
+.nav-hero-title {
+    font-family: "'Cormorant Garamond', Georgia, serif";
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #1C1C1E;
+    margin-bottom: 1rem;
+}
